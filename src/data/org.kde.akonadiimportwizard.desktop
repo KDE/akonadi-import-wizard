@@ -136,5 +136,6 @@ Keywords[sl]=uvoz;migracija;e-pošta;stiki;koledar;Thunderbird;Evolution;
 Keywords[tr]=import;migration;email;contacts;calendar;Thunderbird;Evolution;içe aktar;dışa aktar;e-posta;posta;kişi;takvim;
 Keywords[uk]=import;migration;email;contacts;calendar;Thunderbird;Evolution;імпорт;міграція;перенесення;пошта;контакти;календар;тандерберд;еволюшн;
 Keywords[zh_CN]=import;migration;email;contacts;calendar;Thunderbird;Evolution;daoru;qianyi;dianziyoujian;youjian;lianxiren;rili;导入;迁移;电子邮件;邮件;联系人;日历;
+Keywords[zh_TW]=匯入;郵件;聯絡人;行事曆;轉移;移轉;
 SingleMainWindow=true
 Version=1.5
