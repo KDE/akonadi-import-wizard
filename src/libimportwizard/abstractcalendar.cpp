@@ -9,6 +9,7 @@
 #include "abstractdisplayinfo.h"
 #include <KConfigGroup>
 #include <KSharedConfig>
+#include <kconfig_version.h>
 using namespace Qt::Literals::StringLiterals;
 using namespace LibImportWizard;
 
@@ -38,7 +39,11 @@ void AbstractCalendar::addEvenViewConfig(const QString &groupName, const QString
     KSharedConfigPtr eventViewConfig = KSharedConfig::openConfig(u"eventviewsrc"_s);
     KConfigGroup group = eventViewConfig->group(groupName);
     group.writeEntry(key, value);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 }
 
 #include "moc_abstractcalendar.cpp"

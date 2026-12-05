@@ -13,6 +13,7 @@
 #include <Akonadi/TagCreateJob>
 #include <KConfigGroup>
 #include <KSharedConfig>
+#include <kconfig_version.h>
 
 using namespace Qt::Literals::StringLiterals;
 
@@ -67,7 +68,11 @@ void ImportWizardUtil::mergeLdap(const ldapStruct &ldap)
     if (!ldap.password.isEmpty()) {
         storePassword(u"SelectedPwdBind%1"_s.arg(numberOfLdapSelected), ImportWizardUtil::Ldap, ldap.password);
     }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    grp.syncNow();
+#else
     grp.sync();
+#endif
 }
 
 void ImportWizardUtil::addAkonadiTag(const QList<tagStruct> &tagList)

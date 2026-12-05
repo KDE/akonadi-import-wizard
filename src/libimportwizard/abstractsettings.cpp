@@ -10,6 +10,7 @@
 #include <KIdentityManagementCore/Identity>
 #include <KIdentityManagementCore/IdentityManager>
 #include <MailTransport/TransportManager>
+#include <kconfig_version.h>
 
 #include <KConfigGroup>
 #include <KLocalizedString>
@@ -132,7 +133,11 @@ void AbstractSettings::addKmailConfig(const QString &groupName, const QString &k
 
 void AbstractSettings::syncKmailConfig()
 {
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    mKmailConfig->syncNow();
+#else
     mKmailConfig->sync();
+#endif
 }
 
 int AbstractSettings::readKmailSettings(const QString &groupName, const QString &key)

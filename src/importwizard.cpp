@@ -34,6 +34,7 @@
 #include <MailCommon/MailKernel>
 #include <QMenu>
 #include <QPushButton>
+#include <kconfig_version.h>
 
 using namespace Qt::Literals::StringLiterals;
 
@@ -100,7 +101,11 @@ void ImportWizard::writeConfig()
 {
     KConfigGroup group(KSharedConfig::openConfig(), u"FolderSelectionDialog"_s);
     group.writeEntry("LastSelectedFolder", mSelfilterpage->widget()->mCollectionRequestor->collection().id());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 }
 
 void ImportWizard::updatePagesFromMode()
