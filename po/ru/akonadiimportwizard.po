@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-14 01:04+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2024-11-13 11:03+0300\n"
 "Last-Translator: Olesya Gerasimenko <translation-team@basealt.ru>\n"
 "Language-Team: Basealt Translation Team\n"
@@ -39,13 +39,13 @@ msgstr "exclusion@gmail.com,aspotashev@gmail.com"
 msgid "No program found."
 msgstr "Программ не найдено."
 
-#: importwizard.cpp:45
+#: importwizard.cpp:46
 #, kde-format
 msgctxt "@title:window"
 msgid "PIM Import Tool"
 msgstr "Средство импорта данных PIM"
 
-#: importwizard.cpp:74
+#: importwizard.cpp:75
 #, kde-format
 msgid ""
 "Close KMail before importing data. Some plugins will modify KMail config "
@@ -54,108 +54,108 @@ msgstr ""
 "Прежде чем импортировать данные, закройте KMail. Некоторые модули импорта "
 "изменяют файл конфигурации KMail."
 
-#: importwizard.cpp:130
+#: importwizard.cpp:135
 #, kde-format
 msgid "Step 1: Select Filter"
 msgstr "Шаг 1. Выбор фильтра"
 
-#: importwizard.cpp:135
+#: importwizard.cpp:140
 #, kde-format
 msgid "Step 2: Importing..."
 msgstr "Шаг 2. Импорт"
 
-#: importwizard.cpp:164
+#: importwizard.cpp:169
 #, kde-format
 msgid "Detect program"
 msgstr "Определение программы"
 
-#: importwizard.cpp:169
+#: importwizard.cpp:174
 #, kde-format
 msgid "Select material to import"
 msgstr "Выбор импортируемых данных"
 
-#: importwizard.cpp:173
+#: importwizard.cpp:178
 #, kde-format
 msgid "Import mail messages"
 msgstr "Импорт электронных писем"
 
-#: importwizard.cpp:177
+#: importwizard.cpp:182
 #, kde-format
 msgid "Import mail filters"
 msgstr "Импорт почтовых фильтров"
 
 #. i18n: ectx: property (text), widget (QPushButton, importSettings)
-#: importwizard.cpp:181 ui/autodetect/importsettingpage.ui:47
+#: importwizard.cpp:186 ui/autodetect/importsettingpage.ui:47
 #, kde-format
 msgid "Import settings"
 msgstr "Импорт параметров"
 
-#: importwizard.cpp:185
+#: importwizard.cpp:190
 #, kde-format
 msgid "Import addressbooks"
 msgstr "Импорт адресных книг"
 
-#: importwizard.cpp:189
+#: importwizard.cpp:194
 #, kde-format
 msgid "Import calendars"
 msgstr "Импорт календарей"
 
-#: importwizard.cpp:193
+#: importwizard.cpp:198
 #, kde-format
 msgid "Finish"
 msgstr "Готово"
 
-#: importwizard.cpp:215
+#: importwizard.cpp:220
 #, kde-format
 msgid "Import addressbook from %1..."
 msgstr "Импорт адресной книги из «%1»…"
 
-#: importwizard.cpp:218
+#: importwizard.cpp:223
 #, kde-format
 msgid "Import addressbook from %1: Done"
 msgstr "Завершён импорт адресной книги из «%1»"
 
-#: importwizard.cpp:224
+#: importwizard.cpp:229
 #, kde-format
 msgid "Import filters from %1..."
 msgstr "Импорт фильтров из «%1»…"
 
-#: importwizard.cpp:227
+#: importwizard.cpp:232
 #, kde-format
 msgid "Import filters from %1: Done"
 msgstr "Завершён импорт фильтров из «%1»"
 
-#: importwizard.cpp:233
+#: importwizard.cpp:238
 #, kde-format
 msgid "Import mails from %1..."
 msgstr "Импорт почты из «%1»…"
 
-#: importwizard.cpp:236
+#: importwizard.cpp:241
 #, kde-format
 msgid "Import mails from %1: Done"
 msgstr "Завершён импорт почты из «%1»"
 
-#: importwizard.cpp:242
+#: importwizard.cpp:247
 #, kde-format
 msgid "Import settings from %1..."
 msgstr "Импорт параметров из «%1»…"
 
-#: importwizard.cpp:245
+#: importwizard.cpp:250
 #, kde-format
 msgid "Import settings from %1: Done"
 msgstr "Завершён импорт параметров из «%1»"
 
-#: importwizard.cpp:251
+#: importwizard.cpp:256
 #, kde-format
 msgid "Import calendar from %1..."
 msgstr "Импорт календаря из «%1»…"
 
-#: importwizard.cpp:254
+#: importwizard.cpp:259
 #, kde-format
 msgid "Import calendar from %1: Done"
 msgstr "Завершён импорт календаря из «%1»"
 
-#: importwizard.cpp:341 plugins/balsa/balsaimportdata.cpp:48
+#: importwizard.cpp:346 plugins/balsa/balsaimportdata.cpp:48
 #: plugins/claws-mail/clawsmailimportdata.cpp:51
 #: plugins/evolutionv3/evolutionv3importdata.cpp:70
 #: plugins/icedove/icedoveimportdata.cpp:84
@@ -166,7 +166,7 @@ msgstr "Завершён импорт календаря из «%1»"
 msgid "Import in progress"
 msgstr "Выполняется импорт"
 
-#: importwizard.cpp:348 plugins/balsa/balsaimportdata.cpp:55
+#: importwizard.cpp:353 plugins/balsa/balsaimportdata.cpp:55
 #: plugins/claws-mail/clawsmailimportdata.cpp:59
 #: plugins/evolutionv3/evolutionv3importdata.cpp:77
 #: plugins/icedove/icedoveimportdata.cpp:92
@@ -232,22 +232,22 @@ msgstr[3] "Из «%2» импортирован %1 фильтр."
 msgid "Filters file was not found"
 msgstr "Файл фильтров не был найден."
 
-#: libimportwizard/abstractsettings.cpp:34
+#: libimportwizard/abstractsettings.cpp:35
 #, kde-format
 msgid "Setting up identity..."
 msgstr "Настройка профиля…"
 
-#: libimportwizard/abstractsettings.cpp:42
+#: libimportwizard/abstractsettings.cpp:43
 #, kde-format
 msgid "Identity set up."
 msgstr "Профиль настроен."
 
-#: libimportwizard/abstractsettings.cpp:59
+#: libimportwizard/abstractsettings.cpp:60
 #, kde-format
 msgid "Setting up transport..."
 msgstr "Настройка метода отправки…"
 
-#: libimportwizard/abstractsettings.cpp:71
+#: libimportwizard/abstractsettings.cpp:72
 #, kde-format
 msgid "Transport set up."
 msgstr "Метод отправки настроен."

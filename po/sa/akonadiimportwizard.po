@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadi-import-wizard\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-14 01:04+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2024-12-24 20:39+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -34,13 +34,13 @@ msgstr "skkalwar999@gmail.com"
 msgid "No program found."
 msgstr "कोऽपि कार्यक्रमः न लब्धः।"
 
-#: importwizard.cpp:45
+#: importwizard.cpp:46
 #, kde-format
 msgctxt "@title:window"
 msgid "PIM Import Tool"
 msgstr "PIM आयातसाधनम्"
 
-#: importwizard.cpp:74
+#: importwizard.cpp:75
 #, kde-format
 msgid ""
 "Close KMail before importing data. Some plugins will modify KMail config "
@@ -49,108 +49,108 @@ msgstr ""
 "दत्तांशस्य आयातात् पूर्वं KMail बन्दं कुर्वन्तु । केचन प्लगिन्स् KMail config सञ्चिकां "
 "परिवर्तयिष्यन्ति ।"
 
-#: importwizard.cpp:130
+#: importwizard.cpp:135
 #, kde-format
 msgid "Step 1: Select Filter"
 msgstr "Step 1: Filter इति चिनोतु"
 
-#: importwizard.cpp:135
+#: importwizard.cpp:140
 #, kde-format
 msgid "Step 2: Importing..."
 msgstr "Step 2: आयातः..."
 
-#: importwizard.cpp:164
+#: importwizard.cpp:169
 #, kde-format
 msgid "Detect program"
 msgstr "कार्यक्रमस्य अन्वेषणं कुर्वन्तु"
 
-#: importwizard.cpp:169
+#: importwizard.cpp:174
 #, kde-format
 msgid "Select material to import"
 msgstr "आयातार्थं सामग्रीं चिनोतु"
 
-#: importwizard.cpp:173
+#: importwizard.cpp:178
 #, kde-format
 msgid "Import mail messages"
 msgstr "मेलसन्देशान् आयातयन्तु"
 
-#: importwizard.cpp:177
+#: importwizard.cpp:182
 #, kde-format
 msgid "Import mail filters"
 msgstr "मेल-छिद्रकान् आयातयन्तु"
 
 #. i18n: ectx: property (text), widget (QPushButton, importSettings)
-#: importwizard.cpp:181 ui/autodetect/importsettingpage.ui:47
+#: importwizard.cpp:186 ui/autodetect/importsettingpage.ui:47
 #, kde-format
 msgid "Import settings"
 msgstr "सेटिंग्स् आयातयन्तु"
 
-#: importwizard.cpp:185
+#: importwizard.cpp:190
 #, kde-format
 msgid "Import addressbooks"
 msgstr "पतापुस्तकानि आयातयन्तु"
 
-#: importwizard.cpp:189
+#: importwizard.cpp:194
 #, kde-format
 msgid "Import calendars"
 msgstr "पञ्चाङ्गानि आयातयन्तु"
 
-#: importwizard.cpp:193
+#: importwizard.cpp:198
 #, kde-format
 msgid "Finish"
 msgstr "समापन"
 
-#: importwizard.cpp:215
+#: importwizard.cpp:220
 #, kde-format
 msgid "Import addressbook from %1..."
 msgstr "%1 तः पतापुस्तिका आयातयन्तु..."
 
-#: importwizard.cpp:218
+#: importwizard.cpp:223
 #, kde-format
 msgid "Import addressbook from %1: Done"
 msgstr "%1 तः पतापुस्तिकाम् आयातयन्तु: कृतम्"
 
-#: importwizard.cpp:224
+#: importwizard.cpp:229
 #, kde-format
 msgid "Import filters from %1..."
 msgstr "%1 तः फ़िल्टर् आयातयन्तु..."
 
-#: importwizard.cpp:227
+#: importwizard.cpp:232
 #, kde-format
 msgid "Import filters from %1: Done"
 msgstr "%1 तः फ़िल्टर् आयातयन्तु: कृतम्"
 
-#: importwizard.cpp:233
+#: importwizard.cpp:238
 #, kde-format
 msgid "Import mails from %1..."
 msgstr "%1 तः मेलम् आयातयन्तु..."
 
-#: importwizard.cpp:236
+#: importwizard.cpp:241
 #, kde-format
 msgid "Import mails from %1: Done"
 msgstr "%1 तः मेलम् आयातयन्तु: कृतम्"
 
-#: importwizard.cpp:242
+#: importwizard.cpp:247
 #, kde-format
 msgid "Import settings from %1..."
 msgstr "%1 तः सेटिङ्ग्स् आयातयन्तु..."
 
-#: importwizard.cpp:245
+#: importwizard.cpp:250
 #, kde-format
 msgid "Import settings from %1: Done"
 msgstr "%1 तः सेटिङ्ग्स् आयातयन्तु: कृतम्"
 
-#: importwizard.cpp:251
+#: importwizard.cpp:256
 #, kde-format
 msgid "Import calendar from %1..."
 msgstr "%1 तः पञ्चाङ्गं आयातयन्तु..."
 
-#: importwizard.cpp:254
+#: importwizard.cpp:259
 #, kde-format
 msgid "Import calendar from %1: Done"
 msgstr "%1 तः पञ्चाङ्गम् आयातयन्तु: कृतम्"
 
-#: importwizard.cpp:341 plugins/balsa/balsaimportdata.cpp:48
+#: importwizard.cpp:346 plugins/balsa/balsaimportdata.cpp:48
 #: plugins/claws-mail/clawsmailimportdata.cpp:51
 #: plugins/evolutionv3/evolutionv3importdata.cpp:70
 #: plugins/icedove/icedoveimportdata.cpp:84
@@ -161,7 +161,7 @@ msgstr "%1 तः पञ्चाङ्गम् आयातयन्तु: �
 msgid "Import in progress"
 msgstr "आयातः प्रचलति"
 
-#: importwizard.cpp:348 plugins/balsa/balsaimportdata.cpp:55
+#: importwizard.cpp:353 plugins/balsa/balsaimportdata.cpp:55
 #: plugins/claws-mail/clawsmailimportdata.cpp:59
 #: plugins/evolutionv3/evolutionv3importdata.cpp:77
 #: plugins/icedove/icedoveimportdata.cpp:92
@@ -226,22 +226,22 @@ msgstr[1] "%1 फ़िल्टर् \"%2\" तः आयाताः ।"
 msgid "Filters file was not found"
 msgstr "Filters सञ्चिका न प्राप्ता"
 
-#: libimportwizard/abstractsettings.cpp:34
+#: libimportwizard/abstractsettings.cpp:35
 #, kde-format
 msgid "Setting up identity..."
 msgstr "परिचयस्य स्थापना..."
 
-#: libimportwizard/abstractsettings.cpp:42
+#: libimportwizard/abstractsettings.cpp:43
 #, kde-format
 msgid "Identity set up."
 msgstr "परिचयः स्थापितः।"
 
-#: libimportwizard/abstractsettings.cpp:59
+#: libimportwizard/abstractsettings.cpp:60
 #, kde-format
 msgid "Setting up transport..."
 msgstr "परिवहनस्य स्थापना..."
 
-#: libimportwizard/abstractsettings.cpp:71
+#: libimportwizard/abstractsettings.cpp:72
 #, kde-format
 msgid "Transport set up."
 msgstr "परिवहनं स्थापितं।"

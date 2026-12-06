@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-14 01:04+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2024-08-03 14:24+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -35,121 +35,121 @@ msgstr "franklin@goodhorse.idv.tw, s8321414@gmail.com"
 msgid "No program found."
 msgstr "找不到程式。"
 
-#: importwizard.cpp:45
+#: importwizard.cpp:46
 #, kde-format
 msgctxt "@title:window"
 msgid "PIM Import Tool"
 msgstr "個人資訊管理匯入工具"
 
-#: importwizard.cpp:74
+#: importwizard.cpp:75
 #, kde-format
 msgid ""
 "Close KMail before importing data. Some plugins will modify KMail config "
 "file."
 msgstr "匯入資料前請先關閉 KMail。有些外掛程式會變更 KMail 的設定檔。"
 
-#: importwizard.cpp:130
+#: importwizard.cpp:135
 #, kde-format
 msgid "Step 1: Select Filter"
 msgstr "步驟一：選擇匯入過濾器"
 
-#: importwizard.cpp:135
+#: importwizard.cpp:140
 #, kde-format
 msgid "Step 2: Importing..."
 msgstr "步驟二：匯入信件"
 
-#: importwizard.cpp:164
+#: importwizard.cpp:169
 #, kde-format
 msgid "Detect program"
 msgstr "偵測程式"
 
-#: importwizard.cpp:169
+#: importwizard.cpp:174
 #, kde-format
 msgid "Select material to import"
 msgstr "選擇要匯入的內容"
 
-#: importwizard.cpp:173
+#: importwizard.cpp:178
 #, kde-format
 msgid "Import mail messages"
 msgstr "匯入郵件"
 
-#: importwizard.cpp:177
+#: importwizard.cpp:182
 #, kde-format
 msgid "Import mail filters"
 msgstr "匯入郵件過濾器"
 
 #. i18n: ectx: property (text), widget (QPushButton, importSettings)
-#: importwizard.cpp:181 ui/autodetect/importsettingpage.ui:47
+#: importwizard.cpp:186 ui/autodetect/importsettingpage.ui:47
 #, kde-format
 msgid "Import settings"
 msgstr "匯入設定"
 
-#: importwizard.cpp:185
+#: importwizard.cpp:190
 #, kde-format
 msgid "Import addressbooks"
 msgstr "匯入通訊錄"
 
-#: importwizard.cpp:189
+#: importwizard.cpp:194
 #, kde-format
 msgid "Import calendars"
 msgstr "匯入行事曆"
 
-#: importwizard.cpp:193
+#: importwizard.cpp:198
 #, kde-format
 msgid "Finish"
 msgstr "完成"
 
-#: importwizard.cpp:215
+#: importwizard.cpp:220
 #, kde-format
 msgid "Import addressbook from %1..."
 msgstr "從 %1 匯入通訊錄..."
 
-#: importwizard.cpp:218
+#: importwizard.cpp:223
 #, kde-format
 msgid "Import addressbook from %1: Done"
 msgstr "從 %1 匯入通訊錄：完成"
 
-#: importwizard.cpp:224
+#: importwizard.cpp:229
 #, kde-format
 msgid "Import filters from %1..."
 msgstr "從 %1 匯入郵件過濾器..."
 
-#: importwizard.cpp:227
+#: importwizard.cpp:232
 #, kde-format
 msgid "Import filters from %1: Done"
 msgstr "從 %1 匯入郵件過濾器：完成"
 
-#: importwizard.cpp:233
+#: importwizard.cpp:238
 #, kde-format
 msgid "Import mails from %1..."
 msgstr "從 %1 匯入郵件..."
 
-#: importwizard.cpp:236
+#: importwizard.cpp:241
 #, kde-format
 msgid "Import mails from %1: Done"
 msgstr "從 %1 匯入郵件：完成"
 
-#: importwizard.cpp:242
+#: importwizard.cpp:247
 #, kde-format
 msgid "Import settings from %1..."
 msgstr "從 %1 匯入設定..."
 
-#: importwizard.cpp:245
+#: importwizard.cpp:250
 #, kde-format
 msgid "Import settings from %1: Done"
 msgstr "從 %1 匯入設定：完成"
 
-#: importwizard.cpp:251
+#: importwizard.cpp:256
 #, kde-format
 msgid "Import calendar from %1..."
 msgstr "從 %1 匯入行事曆..."
 
-#: importwizard.cpp:254
+#: importwizard.cpp:259
 #, kde-format
 msgid "Import calendar from %1: Done"
 msgstr "從 %1 匯入行事曆：完成"
 
-#: importwizard.cpp:341 plugins/balsa/balsaimportdata.cpp:48
+#: importwizard.cpp:346 plugins/balsa/balsaimportdata.cpp:48
 #: plugins/claws-mail/clawsmailimportdata.cpp:51
 #: plugins/evolutionv3/evolutionv3importdata.cpp:70
 #: plugins/icedove/icedoveimportdata.cpp:84
@@ -160,7 +160,7 @@ msgstr "從 %1 匯入行事曆：完成"
 msgid "Import in progress"
 msgstr "匯入中..."
 
-#: importwizard.cpp:348 plugins/balsa/balsaimportdata.cpp:55
+#: importwizard.cpp:353 plugins/balsa/balsaimportdata.cpp:55
 #: plugins/claws-mail/clawsmailimportdata.cpp:59
 #: plugins/evolutionv3/evolutionv3importdata.cpp:77
 #: plugins/icedove/icedoveimportdata.cpp:92
@@ -223,22 +223,22 @@ msgstr[0] "已從 %2 匯入 %1 個過濾器"
 msgid "Filters file was not found"
 msgstr "找不到過濾器檔"
 
-#: libimportwizard/abstractsettings.cpp:34
+#: libimportwizard/abstractsettings.cpp:35
 #, kde-format
 msgid "Setting up identity..."
 msgstr "設定身份..."
 
-#: libimportwizard/abstractsettings.cpp:42
+#: libimportwizard/abstractsettings.cpp:43
 #, kde-format
 msgid "Identity set up."
 msgstr "身份已設定。"
 
-#: libimportwizard/abstractsettings.cpp:59
+#: libimportwizard/abstractsettings.cpp:60
 #, kde-format
 msgid "Setting up transport..."
 msgstr "設定郵件傳遞帳號中..."
 
-#: libimportwizard/abstractsettings.cpp:71
+#: libimportwizard/abstractsettings.cpp:72
 #, kde-format
 msgid "Transport set up."
 msgstr "郵件傳遞帳號已設定。"
