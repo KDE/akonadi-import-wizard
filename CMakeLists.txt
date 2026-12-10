@@ -111,6 +111,7 @@ find_package(
     REQUIRED
         Widgets
         Gui
+        Xml
 )
 set(MAILIMPORTER_VERSION "6.9.40")
 set(MAILCOMMON_LIB_VERSION "6.9.40")
@@ -123,8 +124,6 @@ set(QT6KEYCHAIN_LIB_VERSION "0.15.0")
 find_package(KF6Config ${KF_MIN_VERSION} CONFIG REQUIRED)
 find_package(KF6DBusAddons ${KF_MIN_VERSION} CONFIG REQUIRED)
 find_package(KF6Crash ${KF_MIN_VERSION} REQUIRED)
-find_package(KF6KIO ${KF_MIN_VERSION} REQUIRED)
-find_package(KF6Archive ${KF_MIN_VERSION} REQUIRED)
 find_package(KF6IconThemes ${KF_MIN_VERSION} CONFIG REQUIRED)
 find_package(KF6I18n ${KF_MIN_VERSION} CONFIG REQUIRED)
 find_package(KF6DocTools ${KF_MIN_VERSION})

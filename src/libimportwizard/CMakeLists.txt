@@ -86,11 +86,7 @@ target_link_libraries(
     PUBLIC
         KPim6::MailTransport
     PRIVATE
-        KF6::Archive
-        KPim6::PimCommon
         KPim6::MailCommon
-        KPim6::MailImporter
-        KPim6::MailImporterAkonadi
         KF6::I18n
         qt6keychain
 )

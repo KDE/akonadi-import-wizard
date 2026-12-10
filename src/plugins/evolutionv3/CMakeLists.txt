@@ -36,12 +36,10 @@ set_target_properties(
 target_link_libraries(
     evolutionv3importerplugin
     KPim6::ImportWizard
-    KF6::XmlGui
+    KPim6::MailImporter
+    Qt::Xml
     KF6::I18n
-    KF6::Contacts
-    KPim6::MailImporterAkonadi
     KPim6::MailTransport
     KPim6::MailCommon
     KPim6::IdentityManagementCore
-    KPim6::MessageViewer
 )

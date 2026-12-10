@@ -31,10 +31,9 @@ set_target_properties(
 target_link_libraries(
     balsaimporterplugin
     KPim6::ImportWizard
-    KF6::XmlGui
+    KPim6::MailImporter
     KF6::I18n
     KF6::Contacts
-    KPim6::MailImporterAkonadi
     KPim6::MailTransport
     KPim6::MailCommon
     KPim6::IdentityManagementCore
