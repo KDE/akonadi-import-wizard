@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the akonadi-import-wizard package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: akonadi-import-wizard\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:07+0000\n"
-"PO-Revision-Date: 2024-08-20 18:28+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -107,7 +108,7 @@ msgstr "Importēt adrešu grāmatu no „%1“..."
 #: importwizard.cpp:223
 #, kde-format
 msgid "Import addressbook from %1: Done"
-msgstr "Adrešu grāmata importēšana no „%1“ ir pabeigta"
+msgstr "Adrešu grāmatas importēšana no „%1“ ir pabeigta"
 
 #: importwizard.cpp:229
 #, kde-format
@@ -127,7 +128,7 @@ msgstr "Importēt e-pastus no „%1“..."
 #: importwizard.cpp:241
 #, kde-format
 msgid "Import mails from %1: Done"
-msgstr "E-pastu filtrēšana no „%1“ ir pabeigta"
+msgstr "E-pastu importēšana no „%1“ ir pabeigta"
 
 #: importwizard.cpp:247
 #, kde-format
@@ -195,7 +196,7 @@ msgstr "Adrešu grāmata nav atlasīta."
 #: libimportwizard/abstractaddressbook.cpp:69
 #, kde-format
 msgid "Imported from \"%1\""
-msgstr "Importēt no „%1“"
+msgstr "Importēts no „%1“"
 
 #: libimportwizard/abstractaddressbook.cpp:88
 #, kde-format
@@ -218,7 +219,7 @@ msgid "1 filter was imported from \"%2\""
 msgid_plural "%1 filters were imported from \"%2\""
 msgstr[0] "%1 filtrs ir importēts no „%2“"
 msgstr[1] "%1 filtri ir importēti no „%2“"
-msgstr[2] "%1 filtru ir importēti no „%2“"
+msgstr[2] "%1 filtru ir importēts no „%2“"
 
 #: libimportwizard/abstractimporter.cpp:69
 #, kde-format
@@ -233,7 +234,7 @@ msgstr "Iestata identitāti..."
 #: libimportwizard/abstractsettings.cpp:43
 #, kde-format
 msgid "Identity set up."
-msgstr "Identitātes iestatīšana."
+msgstr "Identitāte ir iestatīta."
 
 #: libimportwizard/abstractsettings.cpp:60
 #, kde-format
@@ -397,7 +398,7 @@ msgstr "Kopsavilkums:"
 #: ui/autodetect/importmailpage.ui:32 ui/manual/manualselectfilterpage.ui:136
 #, kde-format
 msgid "Please select the folder to import to:"
-msgstr "Atlasiet mapi, uz kuru importēt:"
+msgstr "Atlasiet mapi, kurā importēt:"
 
 #. i18n: ectx: property (text), widget (QPushButton, importMails)
 #: ui/autodetect/importmailpage.ui:60
@@ -442,14 +443,14 @@ msgid ""
 "This wizard will import mail messages, addressbook entries, filters and/or "
 "settings from other mail programs into KMail"
 msgstr ""
-"Šis vednis no citām e-pasta programmām uz „KMail“ importēs e-pasta vēstules, "
-"adrešu grāmatu ierakstus, filtrus un/vai iestatījumus"
+"Šis vednis importēs „KMail“ programmā e-pasta vēstules, adrešu grāmatu "
+"ierakstus, filtrus un/vai iestatījumus no citām e-pasta programmām"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: ui/autodetect/selectcomponentpage.ui:136
 #, kde-format
 msgid "Or select types of material to import:"
-msgstr "Vai atlasiet importējamā materiāla veidu:"
+msgstr "Vai arī atlasiet importējamo materiālu veidus:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, everything)
 #: ui/autodetect/selectcomponentpage.ui:143
@@ -521,4 +522,4 @@ msgstr ""
 #: ui/manual/manualselectfilterpage.ui:146
 #, kde-format
 msgid "Remove &duplicate messages during import"
-msgstr "Importēšanas laikā noņemt &dublējošās vēstules"
+msgstr "Importēšanas laikā noņemt &dublētās vēstules"
