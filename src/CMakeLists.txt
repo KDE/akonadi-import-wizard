@@ -5,6 +5,16 @@ add_subdirectory(libimportwizard)
 file(GLOB ICONS_SRCS "${CMAKE_CURRENT_SOURCE_DIR}/icons/*-apps-kontact-import-wizard.png")
 ecm_add_app_icon(importwizard_SRCS ICONS ${ICONS_SRCS})
 add_executable(akonadiimportwizard)
+if(APPLE)
+    set_target_properties(
+        akonadiimportwizard
+        PROPERTIES
+            MACOSX_BUNDLE_BUNDLE_NAME
+                "KMail Import Wizard"
+            MACOSX_BUNDLE_GUI_IDENTIFIER
+                "org.kde.akonadiimportwizard"
+    )
+endif()
 
 target_sources(
     akonadiimportwizard
