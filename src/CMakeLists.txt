@@ -3,8 +3,8 @@ add_subdirectory(icons)
 add_subdirectory(libimportwizard)
 
 file(GLOB ICONS_SRCS "${CMAKE_CURRENT_SOURCE_DIR}/icons/*-apps-kontact-import-wizard.png")
-ecm_add_app_icon(importwizard_SRCS ICONS ${ICONS_SRCS})
 add_executable(akonadiimportwizard)
+ecm_add_app_icon(akonadiimportwizard ICONS ${ICONS_SRCS})
 if(APPLE)
     set_target_properties(
         akonadiimportwizard
