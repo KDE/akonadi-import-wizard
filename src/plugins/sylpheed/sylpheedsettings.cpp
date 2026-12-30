@@ -314,14 +314,12 @@ void SylpheedSettings::readPop3Account(const KConfigGroup &accountConfig, bool c
             break;
         }
     }
-    if (accountConfig.hasKey(u"remove_mail"_s)) {
-        const bool removeMail = (accountConfig.readEntry(u"remove_mail"_s, 1) == 1);
-        settings.insert(u"LeaveOnServer"_s, removeMail);
-    }
+    // Sylpheed only applies message_leave_time when remove_mail is enabled
+    const bool removeMail = (accountConfig.readEntry(u"remove_mail"_s, 1) == 1);
+    const int messageLeaveTime = accountConfig.readEntry(u"message_leave_time"_s, 7);
+    settings.insert(u"LeaveOnServer"_s, !removeMail || messageLeaveTime > 0);
+    settings.insert(u"LeaveOnServerDays"_s, (removeMail && messageLeaveTime > 0) ? messageLeaveTime : -1);
 
-    if (accountConfig.hasKey(u"message_leave_time"_s)) {
-        settings.insert(u"LeaveOnServerDays"_s, accountConfig.readEntry(u"message_leave_time"_s));
-    }
     const QString user = accountConfig.readEntry(u"user_id"_s);
     settings.insert(u"Login"_s, user);
 
