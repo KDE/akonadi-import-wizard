@@ -464,7 +464,7 @@ void SylpheedSettings::readIdentity(const KConfigGroup &accountConfig)
         identity->setReplyToAddr(value);
     }
 
-    if (SylpheedSettingsUtils::readConfig(u"daft_folder"_s, accountConfig, value, false)) {
+    if (SylpheedSettingsUtils::readConfig(u"draft_folder"_s, accountConfig, value, false)) {
         identity->setDrafts(MailCommon::Util::convertFolderPathToCollectionStr(value));
     }
 
