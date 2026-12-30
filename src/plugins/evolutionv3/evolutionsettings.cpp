@@ -301,7 +301,7 @@ void EvolutionSettings::extractAccountInfo(const QString &info)
                     QUrl serverUrl(server.text());
                     const QString scheme = serverUrl.scheme();
                     QMap<QString, QVariant> settings;
-                    const int port = serverUrl.port();
+                    const uint port = serverUrl.port();
 
                     const QString path = serverUrl.path();
                     qCDebug(EVOLUTIONPLUGIN_LOG) << " path !" << path;

@@ -681,7 +681,7 @@ void ThunderbirdSettings::readAccount()
             }
 
             found = false;
-            const int port = mHashConfig.value(accountName + u".port"_s).toInt(&found);
+            const uint port = mHashConfig.value(accountName + u".port"_s).toUInt(&found);
             if (found) {
                 settings.insert(u"Port"_s, port);
             }
