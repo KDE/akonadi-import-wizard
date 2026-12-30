@@ -11,6 +11,6 @@
 
 namespace SylpheedSettingsUtils
 {
-bool readConfig(const QString &key, const KConfigGroup &accountConfig, int &value, bool remove_underscore);
+bool readConfig(const QString &key, const KConfigGroup &accountConfig, uint &value, bool remove_underscore);
 bool readConfig(const QString &key, const KConfigGroup &accountConfig, QString &value, bool remove_underscore);
 }

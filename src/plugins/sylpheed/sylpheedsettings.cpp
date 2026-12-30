@@ -293,7 +293,7 @@ void SylpheedSettings::readPop3Account(const KConfigGroup &accountConfig, bool c
     const QString name = accountConfig.readEntry(u"name"_s);
     const QString inbox = MailCommon::Util::convertFolderPathToCollectionStr(accountConfig.readEntry(u"inbox"_s));
     settings.insert(u"TargetCollection"_s, inbox);
-    int port = 0;
+    uint port = 0;
     if (SylpheedSettingsUtils::readConfig(u"pop_port"_s, accountConfig, port, true)) {
         settings.insert(u"Port"_s, port);
     }
@@ -372,7 +372,7 @@ void SylpheedSettings::readImapAccount(const KConfigGroup &accountConfig, bool c
         break;
     }
 
-    int port = 0;
+    uint port = 0;
     if (SylpheedSettingsUtils::readConfig(u"imap_port"_s, accountConfig, port, true)) {
         settings.insert(u"ImapPort"_s, port);
     }
@@ -489,7 +489,7 @@ QString SylpheedSettings::readTransport(const KConfigGroup &accountConfig)
         mt->setIdentifier(u"SMTP"_s);
         mt->setName(smtpserver);
         mt->setHost(smtpserver);
-        int port = 0;
+        uint port = 0;
         if (SylpheedSettingsUtils::readConfig(u"smtp_port"_s, accountConfig, port, true)) {
             mt->setPort(port);
         }
