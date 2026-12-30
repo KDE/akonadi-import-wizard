@@ -55,7 +55,7 @@ int main(int argc, char *argv[])
     ImportWizard::WizardMode mode = ImportWizard::WizardMode::AutoDetect;
     if (parser.isSet(modeOption)) {
         if (!parser.positionalArguments().isEmpty()) {
-            const QString modeStr = parser.positionalArguments().at(0);
+            const QString modeStr = parser.value(modeOption);
             if (modeStr == QLatin1StringView("manual")) {
                 mode = ImportWizard::WizardMode::Manual;
             }
