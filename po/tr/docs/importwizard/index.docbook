@@ -1,0 +1,294 @@
+<?xml version="1.0" ?>
+<!DOCTYPE article PUBLIC "-//KDE//DTD DocBook XML V4.5-Based Variant V1.1//EN"
+"dtd/kdedbx45.dtd" [
+  <!ENTITY i18n-importwizard "<application
+>İçe Aktarma Sihirbazı</application
+>">
+  <!ENTITY % addindex "IGNORE">
+  <!ENTITY % Turkish "INCLUDE">
+]>
+
+<article id="importwizard" lang="&language;">
+
+<articleinfo id="importwizardinfo">
+
+<title
+>&i18n-importwizard; El Kitabı</title>
+
+<authorgroup>
+<author
+><personname
+> <firstname
+>Laurent</firstname
+> <surname
+>Montel</surname
+> </personname
+> <email
+>montel@kde.org</email
+> </author>
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+</authorgroup>
+
+<copyright>
+<year
+>2013</year>
+<holder
+>Laurent Montel</holder>
+</copyright>
+
+<date
+>2016‒07‒27</date>
+<releaseinfo
+>5.3.40 (Uygulamalar 16.08)</releaseinfo>
+
+</articleinfo>
+
+<sect1 id="introduction">
+<title
+>Giriş</title>
+
+<para
+>&i18n-importwizard;, kullanıcı hesabınızda algılanan aşağıdaki posta istemcilerinden e-postaları, ayarları, adres defterini ve takvim verilerini içe aktarmayı sağlar:</para>
+
+<para
+><application
+>Trojitá</application
+>, <application
+>Evolution 1.x – 3.x</application
+>, <application
+>OS X Mail</application
+>, <application
+>Opera</application
+>, <application
+>Sylpheed</application
+>, <application
+>Thunderbird/Mozilla</application
+>, <application
+>The Bat!</application
+>, <application
+>Outlook Express</application
+>, <application
+>Balsa</application
+>, <application
+>Pegasus-Mail</application
+> ve <application
+>Claws Mail</application
+> </para>
+
+<para
+>Ayrıca <application
+>KMail Arşivi</application
+>, <application
+>mbox (Unix, Evolution)</application
+>, &kmail; Maildir’leri, <application
+>Icedove</application
+>, <application
+>Lotus Notes</application
+>, <application
+>Düz Metin</application
+> ve <application
+>Mailman</application
+> arşivleri için elle içe aktarmayı kullanabilirsiniz. </para>
+
+<para
+>Posta verisi kendiliğinden algılanmazsa başlangıç penceresinde <guibutton
+>Elle Seçim</guibutton
+> ögesine tıklayın ve <link linkend="manual-import"
+>Elle İçe Aktarma</link
+> özelliklerini kullanın. </para>
+
+<para
+>&i18n-importwizard; doğrudan uygulama başlatıcıdan başlatılabilir. Kendiliğinden algılama için &kmail; içinden <menuchoice
+><guimenu
+>Araçlar</guimenu
+><guimenuitem
+>İçe Aktarma Sihirbazı</guimenuitem
+></menuchoice
+>, elle içe aktarma için ise &kmail; içinden <menuchoice
+><guimenu
+>Dosya</guimenu
+> <guimenuitem
+>İletiler İçe Aktar</guimenuitem
+></menuchoice
+> ögesi kullanılabilir. </para>
+
+<note>
+<para
+>Verileri içe aktarmadan önce &kmail; uygulamasını kapatın. Bazı eklentiler &kmail; yapılandırma dosyasını değiştirir.</para>
+</note>
+
+<para
+>Postaları içe aktaran diğer izlenceler hakkında bilgi için lütfen <ulink url="help:/pimdataexporter"
+>PIM Verisi Dışa Aktarıcısı</ulink
+> el kitabını okuyun.</para>
+
+<sect2 id="detected-mailers">
+<title
+>Algılanan Posta Uygulamaları</title>
+
+<para
+>İçe aktarma sihirbazı, başlangıçta desteklenen tüm e-posta uygulamalarını algılar ve bunları pencerede listeler. İçe aktarmak istediğiniz e-posta uygulamasını seçin ve <guibutton
+>Sonraki</guibutton
+> düğmesine tıklayın. Ardından sihirbaz, her şeyi içe aktarmak isteyip istemediğinizi sorar veya içe aktarılacak veri türlerini seçmeniz için seçenekler sunar.</para>
+
+<screenshot>
+<screeninfo
+>İçe Aktarma Seçimi</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="import-selection.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>İçe Aktarma Seçimi</phrase>
+    </textobject>
+    <caption>
+      <para
+>İçe Aktarma Seçimi</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+
+<para
+>İçe aktarılacak veriler ekranındaki seçimlerinize bağlı olarak aşağıdaki ekranlardan birini veya birkaçını görürsünüz:</para>
+
+<itemizedlist>
+
+<listitem
+><para
+>Posta iletilerini içe aktarmak için e-posta iletilerinizin içe aktarılacağı klasörü seçmelisiniz. Seçtikten sonra <guibutton
+>Posta İçe Aktar</guibutton
+> düğmesine tıklayın. İlerleme çubuğu %​100’e ulaştığında <guibutton
+>Sonraki</guibutton
+> düğmesine veya bu son veri seçiminizse <guibutton
+>Bitir</guibutton
+> düğmesine tıklayın.</para
+></listitem>
+
+<listitem
+><para
+>Posta süzgeçlerini içe aktarmak için <guibutton
+>Süzgeçler İçe Aktar</guibutton
+> düğmesine tıklayın; bulunan tüm süzgeçler içe aktarılır. Bittiğinde <guibutton
+>Sonraki</guibutton
+> düğmesine veya bu son veri seçiminizse <guibutton
+>Bitir</guibutton
+> düğmesine tıklayın.</para
+></listitem>
+
+<listitem
+><para
+>Ayarları içe aktarmak için <guibutton
+>Ayarlar içe aktar</guibutton
+> düğmesine tıklayın. Sihirbaz size bazı sorular sorar; &eg; var olmayan hesap klasörleri için hangi klasörün kullanılacağı. Sihirbaz, kimliğinizi de oluşturur. Tamamlandığında <guibutton
+>Sonraki</guibutton
+> düğmesine veya bu son veri seçiminizse <guibutton
+>Bitir</guibutton
+> düğmesine tıklayın.</para
+></listitem>
+
+<listitem
+><para
+>Adres defterlerini veya takvimleri içe aktarmak için <guibutton
+>Adres defterini içe aktar</guibutton
+> veya <guibutton
+>Takvim İçe Aktar</guibutton
+> düğmesine tıklayın; bulunan tüm adres defterleri veya takvimler içe aktarılır. Tamamlandığında <guibutton
+>Sonraki</guibutton
+> düğmesine tıklayın.</para
+></listitem>
+</itemizedlist>
+
+<para
+>Tamamlayıp sihirbazdan çıkmak için <guibutton
+>Bitir</guibutton
+> düğmesine tıklayın. Sihirbazı herhangi bir anda sonlandırmak isterseniz <guibutton
+>İptal</guibutton
+> düğmesine tıklayabilirsiniz.</para>
+
+</sect2>
+
+<sect2 id="manual-import">
+<title
+>Elle İçe Aktarma</title>
+
+<para>
+<screenshot>
+<screeninfo
+>Elle İçe Aktarma</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="manual-import.png" format="PNG"/>
+    </imageobject>
+  </mediaobject>
+</screenshot>
+</para>
+
+<note
+><para
+>Lütfen diğer e-posta istemcisindeki klasörlerinizi sıkıştırdığınızdan emin olun.</para
+></note>
+<para
+>Açılır kutudan önceki e-posta programınızı seçin. İletişim kutusunun ortasındaki metin alanı, (varsa) özel yönergelerle ve bu uygulamanın e-posta iletilerini depoladığı bilinen konumla güncellenir. Bu yönergeleri izleyin ve ardından iletilerinizin içe aktarılacağı klasörü seçin.</para>
+<para
+>Yinelenen iletileri kaldırmak istiyorsanız <guilabel
+>İçe aktarma sırasında yinelemeli iletileri sil</guilabel
+> seçeneğini işaretleyin. Bir dosya seçme iletişim kutusu açılır; yönergelerde belirtilen dosyayı/klasörü seçmeniz gerekir. İçe aktarmayı tamamlamak için <guibutton
+>Sonraki</guibutton
+> düğmesine tıklayın. İçe aktarma bittiğinde, başka bir uygulamadan içe aktarmak için <guibutton
+>Geri</guibutton
+> düğmesine veya çıkmak için <guibutton
+>Bitir</guibutton
+> düğmesine tıklayabilirsiniz. </para>
+</sect2>
+
+</sect1>
+
+<sect1 id="credits">
+
+<title
+>Emeği Geçenler ve Lisans</title>
+
+<para
+>&i18n-importwizard;</para>
+<para
+>Program telif hakkı 2013 Laurent Montel montel@kde.org </para>
+<para
+>Elle İçe Aktarma bölümü, KMailCVT el kitabının değiştirilmiş bir kopyasıdır</para>
+<para
+>Belgelendirme telif hakkı &copy; 2013 Laurent Montel montel@kde.org ve Scarlett Clark scarlett@scarlettgatelyclark.com </para>
+
+<para
+>Çeviri: Emir SARI <email
+>emir_sari@icloud.com</email
+></para
+> &underFDL; &underGPL; </sect1>
+
+</article>
+
+<!--
+Local Variables:
+mode: xml
+sgml-minimize-attributes:nil
+sgml-general-insert-case:lower
+sgml-indent-step:0
+sgml-indent-data:nil
+End:
+
+vim:tabstop=2:shiftwidth=2:expandtab
+kate: space-indent on; indent-width 2; tab-width 2; indent-mode none;
+-->
